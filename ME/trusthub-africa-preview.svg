@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="trust-bg" x1="84" y1="48" x2="1090" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF2FF"/>
+      <stop offset="1" stop-color="#E7FFF3"/>
+    </linearGradient>
+    <linearGradient id="trust-blue" x1="680" y1="238" x2="930" y2="358" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCEBFF"/>
+      <stop offset="1" stop-color="#C9F7E5"/>
+    </linearGradient>
+    <linearGradient id="trust-card-one" x1="154" y1="422" x2="407" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF1FF"/>
+      <stop offset="1" stop-color="#CADBFF"/>
+    </linearGradient>
+    <linearGradient id="trust-card-two" x1="473" y1="422" x2="726" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8F8EE"/>
+      <stop offset="1" stop-color="#C9F2D8"/>
+    </linearGradient>
+    <linearGradient id="trust-card-three" x1="792" y1="422" x2="1045" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F1EAFE"/>
+      <stop offset="1" stop-color="#DFD3FF"/>
+    </linearGradient>
+    <filter id="trust-shadow" x="30" y="24" width="1140" height="696" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" rx="34" fill="url(#trust-bg)"/>
+  <circle cx="1095" cy="84" r="115" fill="#C5E7FF" fill-opacity=".52"/>
+  <circle cx="85" cy="660" r="135" fill="#BFF2D7" fill-opacity=".55"/>
+  <rect x="63" y="60" width="1074" height="610" rx="28" fill="#A2B5CD" fill-opacity=".17" filter="url(#trust-shadow)"/>
+  <rect x="64" y="48" width="1072" height="624" rx="28" fill="#fff"/>
+  <path d="M64 76c0-15.464 12.536-28 28-28h1016c15.46 0 28 12.536 28 28v70H64V76Z" fill="#fff"/>
+  <path d="M96 94h32l-3.5 31.5-12.5 8-12.5-8L96 94Z" fill="#2352D6"/>
+  <path d="m103 103 9 6 9-6M112 109v13" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="101" cy="102" r="3" fill="#7ED7A4"/>
+  <circle cx="123" cy="102" r="3" fill="#7ED7A4"/>
+  <text x="140" y="108" fill="#162A55" font-family="Arial,sans-serif" font-size="24" font-weight="700">TrustHub Africa</text>
+  <text x="730" y="106" fill="#596B85" font-family="Arial,sans-serif" font-size="16" font-weight="600">Discover</text>
+  <text x="835" y="106" fill="#596B85" font-family="Arial,sans-serif" font-size="16" font-weight="600">Categories</text>
+  <text x="963" y="106" fill="#596B85" font-family="Arial,sans-serif" font-size="16" font-weight="600">Sell an item</text>
+  <circle cx="1080" cy="98" r="22" fill="#E5EDFF"/>
+  <path d="M1072 101c0-5 3.5-8 8-8s8 3 8 8v3h-16v-3Z" fill="#315DD4"/>
+  <circle cx="1080" cy="88" r="4" fill="#315DD4"/>
+  <text x="112" y="215" fill="#5A6D88" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">A CAMPUS MARKETPLACE CONCEPT</text>
+  <text x="110" y="270" fill="#102650" font-family="Arial,sans-serif" font-size="43" font-weight="700">Find useful things.</text>
+  <text x="110" y="319" fill="#102650" font-family="Arial,sans-serif" font-size="43" font-weight="700">Trade with confidence.</text>
+  <text x="112" y="354" fill="#64738A" font-family="Arial,sans-serif" font-size="18">A clearer way for students to discover campus listings.</text>
+  <rect x="110" y="375" width="470" height="51" rx="16" fill="#F4F7FC" stroke="#E3EAF4"/>
+  <circle cx="137" cy="400" r="8" stroke="#71819A" stroke-width="2.5"/>
+  <path d="m143 406 7 7" stroke="#71819A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="166" y="406" fill="#8390A5" font-family="Arial,sans-serif" font-size="16">Search campus listings</text>
+  <rect x="680" y="185" width="365" height="220" rx="24" fill="url(#trust-blue)"/>
+  <path d="M715 355c45-87 102-115 164-94 44 14 82 12 128-18" stroke="#58B8A0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <circle cx="757" cy="289" r="35" fill="#fff"/>
+  <path d="m744 274 13-7 13 7-2 23-11 7-11-7-2-23Z" fill="#315DD4"/>
+  <path d="m751 282 6 4 7-4M757 286v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <rect x="829" y="225" width="151" height="125" rx="17" fill="#fff" fill-opacity=".88"/>
+  <rect x="846" y="241" width="117" height="68" rx="12" fill="#E6EEFF"/>
+  <path d="M867 290h73M880 276h49M892 262h25" stroke="#82A1E7" stroke-width="7" stroke-linecap="round"/>
+  <text x="848" y="333" fill="#20375C" font-family="Arial,sans-serif" font-size="14" font-weight="700">Campus finds</text>
+  <rect x="110" y="458" width="299" height="168" rx="18" fill="#fff" stroke="#E7EDF5"/>
+  <rect x="126" y="474" width="267" height="89" rx="13" fill="url(#trust-card-one)"/>
+  <rect x="218" y="493" width="76" height="54" rx="5" fill="#fff" stroke="#7188BF" stroke-width="3"/>
+  <path d="m218 506 38 22 38-22" stroke="#7188BF" stroke-width="2"/>
+  <text x="128" y="590" fill="#20375C" font-family="Arial,sans-serif" font-size="16" font-weight="700">Textbooks &amp; study tools</text>
+  <text x="128" y="612" fill="#75849A" font-family="Arial,sans-serif" font-size="13">Illustrative listing</text>
+  <rect x="450" y="458" width="299" height="168" rx="18" fill="#fff" stroke="#E7EDF5"/>
+  <rect x="466" y="474" width="267" height="89" rx="13" fill="url(#trust-card-two)"/>
+  <path d="M557 533c0-22 18-40 40-40s40 18 40 40v10h-80v-10Z" fill="#FFF8E8" stroke="#49A56C" stroke-width="3"/>
+  <path d="M568 493v-8h58v8" stroke="#49A56C" stroke-width="5" stroke-linecap="round"/>
+  <text x="468" y="590" fill="#20375C" font-family="Arial,sans-serif" font-size="16" font-weight="700">Everyday campus essentials</text>
+  <text x="468" y="612" fill="#75849A" font-family="Arial,sans-serif" font-size="13">Illustrative listing</text>
+  <rect x="790" y="458" width="299" height="168" rx="18" fill="#fff" stroke="#E7EDF5"/>
+  <rect x="806" y="474" width="267" height="89" rx="13" fill="url(#trust-card-three)"/>
+  <path d="M900 495h77l12 15v37h-101v-38l12-14Z" fill="#fff" stroke="#8A6BD0" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M900 495h77v15h-77z" fill="#C9B6F4"/>
+  <circle cx="930" cy="553" r="6" fill="#8A6BD0"/>
+  <circle cx="955" cy="553" r="6" fill="#8A6BD0"/>
+  <text x="808" y="590" fill="#20375C" font-family="Arial,sans-serif" font-size="16" font-weight="700">Student-to-student finds</text>
+  <text x="808" y="612" fill="#75849A" font-family="Arial,sans-serif" font-size="13">Illustrative listing</text>
+</svg>

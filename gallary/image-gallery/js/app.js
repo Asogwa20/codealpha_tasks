@@ -606,10 +606,15 @@ function setupSearch() {
   });
 }
 
+function initBrandHome() {
+  document.getElementById("brandHomeBtn")?.addEventListener("click", () => setView("dashboard"));
+}
+
 async function init() {
   initTheme();
   initSidebar();
   setupNavigation();
+  initBrandHome();
   closeDialogsOnOutsideClick();
   setupUploads();
   setupSearch();
